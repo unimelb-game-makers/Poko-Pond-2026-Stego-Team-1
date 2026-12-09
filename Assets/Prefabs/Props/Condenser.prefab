@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 3951438554029866364}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.402, y: -0.019, z: 0}
+  m_LocalPosition: {x: 0.001, y: 0.028, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -50,7 +50,7 @@ MonoBehaviour:
   m_BlendStyleIndex: 0
   m_FalloffIntensity: 0.6
   m_Color: {r: 0.45, g: 0.85, b: 1, a: 1}
-  m_Intensity: 1.2
+  m_Intensity: 3
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 1d8ebba400000000
@@ -74,7 +74,7 @@ MonoBehaviour:
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0.4
-  m_PointLightOuterRadius: 1
+  m_PointLightOuterRadius: 3
   m_ShapeLightParametricSides: 5
   m_ShapeLightParametricAngleOffset: 0
   m_ShapeLightParametricRadius: 1
@@ -133,8 +133,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -21, y: -5, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 7488760897089607560}
   - {fileID: 6824047766928843888}
@@ -305,17 +305,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 4980970827374547946}
     m_Modifications:
+    - target: {fileID: 1357606628154437402, guid: ed93f7decd1c84ade86a8b3dd2c8b0f9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1357606628154437402, guid: ed93f7decd1c84ade86a8b3dd2c8b0f9, type: 3}
+      propertyPath: InitialModule.startSize.scalar
+      value: 0.15
+      objectReference: {fileID: 0}
     - target: {fileID: 4610746622371580818, guid: ed93f7decd1c84ade86a8b3dd2c8b0f9, type: 3}
       propertyPath: m_Name
       value: Ambience_Drips
       objectReference: {fileID: 0}
     - target: {fileID: 5777668090305042640, guid: ed93f7decd1c84ade86a8b3dd2c8b0f9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.2
+      value: -0.003
       objectReference: {fileID: 0}
     - target: {fileID: 5777668090305042640, guid: ed93f7decd1c84ade86a8b3dd2c8b0f9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.4
+      value: 0.014
       objectReference: {fileID: 0}
     - target: {fileID: 5777668090305042640, guid: ed93f7decd1c84ade86a8b3dd2c8b0f9, type: 3}
       propertyPath: m_LocalPosition.z

@@ -8,6 +8,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 359422883720670241, guid: c80668783e77bc484851e0dd8a960e6c, type: 3}
+      propertyPath: onIntensity
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 359422883720670241, guid: c80668783e77bc484851e0dd8a960e6c, type: 3}
+      propertyPath: offIntensity
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 613720306691449309, guid: c80668783e77bc484851e0dd8a960e6c, type: 3}
       propertyPath: size
       value: 1
@@ -693,7 +701,7 @@ ParticleSystem:
     boxThickness: {x: 0, y: 0, z: 0}
     radiusThickness: 0.1
     donutRadius: 0.2
-    m_Position: {x: 0, y: 0, z: 0}
+    m_Position: {x: 0, y: 1.5, z: 0}
     m_Rotation: {x: 0, y: 0, z: 0}
     m_Scale: {x: 1, y: 1, z: 1}
     placementMode: 0
